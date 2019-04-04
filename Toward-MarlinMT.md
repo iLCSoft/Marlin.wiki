@@ -2,6 +2,12 @@
 
 This page serves at main entrance point of documentation regarding the work on a parallel version of Marlin, so called MarlinMT. You'll find different resources and TODO items toward the achievment of the project.
 
+## Parallelization strategy
+
+### General considerations
+
+### Event processing scheduler
+
 ## Histograming component in Marlin
 
 The current implementation in Marlin is done using the AIDA interface with a ROOT implementation. However nothing of this is thread safe and could be use in a MT environment for free. Some work has to be done toward achieving a simple prototype for this histograming component.
