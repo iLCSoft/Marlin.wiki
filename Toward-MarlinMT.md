@@ -13,3 +13,14 @@ The current implementation in Marlin is done using the AIDA interface with a ROO
 ### Wishlist of functionalities
 
 ### API description
+
+
+## Conditions data handling
+
+### Current condition data handling: LCCD
+
+### Bottlenecks in current implementation
+
+### Wishlist of functionalities
+
+### Implementation with DD4hep
