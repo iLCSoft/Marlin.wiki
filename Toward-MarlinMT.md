@@ -55,3 +55,10 @@ The current implementation in Marlin is done using the AIDA interface with a ROO
 ### General considerations
 
 ### Issues and re-implementation solutions in MT world
+
+
+## Geometry access in Marlin
+
+### Current implementation with Gear/DD4hep
+
+### Issues and re-implementation solutions in MT world
