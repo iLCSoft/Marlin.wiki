@@ -62,3 +62,12 @@ The current implementation in Marlin is done using the AIDA interface with a ROO
 ### Current implementation with Gear/DD4hep
 
 ### Issues and re-implementation solutions in MT world
+
+
+## The ILD reconstruction chain
+
+### General considerations
+
+### Listing of thread safety issues
+
+### Listing of workaround and re-implementation solutions
