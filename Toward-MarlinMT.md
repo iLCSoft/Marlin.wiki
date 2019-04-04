@@ -48,3 +48,10 @@ The current implementation in Marlin is done using the AIDA interface with a ROO
 ### Bottelnecks
 
 ### Thread-safety in streamlog
+
+
+## Random seed generation
+
+### General considerations
+
+### Issues and re-implementation solutions in MT world
