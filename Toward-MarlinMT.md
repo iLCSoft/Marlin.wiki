@@ -24,3 +24,12 @@ The current implementation in Marlin is done using the AIDA interface with a ROO
 ### Wishlist of functionalities
 
 ### Implementation with DD4hep
+
+
+## LCIO output writing
+
+### Current serial implementation
+
+### Bottlenecks in MT world
+
+### Possible MT implementations
