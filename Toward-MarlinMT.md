@@ -32,7 +32,14 @@ The current implementation in Marlin is done using the AIDA interface with a ROO
 ### Implementation with DD4hep
 
 
-## LCIO output writing
+## LCIO library thread-safety issues
+
+### Listing of issues for MT use
+
+### Listing of solutions
+
+
+## LCIO output writing component
 
 ### Current serial implementation
 
