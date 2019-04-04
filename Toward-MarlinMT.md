@@ -39,3 +39,12 @@ The current implementation in Marlin is done using the AIDA interface with a ROO
 ### Bottlenecks in MT world
 
 ### Possible MT implementations
+
+
+## Logging in Marlin
+
+### streamlog library
+
+### Bottelnecks
+
+### Thread-safety in streamlog
