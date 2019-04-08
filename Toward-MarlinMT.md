@@ -31,8 +31,8 @@ Linear RAM usage may be a concern because there are some extreme histogramming u
 Parallel histogramming is not a new problem, and surely we can find past experiments and learn from them.
 
 - ROOT 6 histograms are not thread-safe, so Gaudi guards accesses to them with a lock
-- ROOT 7 histograms should be built with threading in mind, the current preview should be investigated
-- Parallel histogramming also came up during Geant4 studies at LAL, may want to ask Guy Barrand
+- ROOT 7 histograms should be more parallel-friendly, current preview should be investigated
+- Parallel histogramming also came up in Geant4, may want to ask Guy Barrand @ LAL
 
 ROOT histograms have had many development hours put into them, and they are what users will expect, so...
 
