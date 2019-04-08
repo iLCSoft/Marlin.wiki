@@ -17,8 +17,8 @@ The current implementation in Marlin is done using the AIDA interface with a ROO
 Parallel histogramming is a trade-off between CPU usage, RAM usage, scalability and complexity. Consider some classic strategies:
 
 - Mutexes and atomic bins are most RAM-efficient, but cost CPU time and do not scale well to many concurrent accesses.
-    * Mutex locking cost can be amortized by inserting many pieces of data at once, unclear if users can & will do it.
-    * Atomics enable some concurrency as long as accesses are spread out across bins, but do not benefit from batching.
+    * Mutex cost can be amortized by filling many points at once, unclear if users can & will do it.
+    * Atomics allow some concurrency if accesses are spread out across bins, but cannot use batching.
 - Thread-local histograms are most scalable and cost minimal CPU, but RAM usage scales linearly with threads.
 - A compromise with several locked histograms, but less than one per thread, allows fine-tuning the memory/scalability compromise at some implementation complexity cost.
 
