@@ -36,7 +36,7 @@ Parallel histogramming is not a new problem, and surely we can find past experim
 
 ROOT histograms have had many development hours put into them, and they are what users will expect, so...
 
-1. We probably want to reuse their API and implementation unless there is a very good reason not to.
+1. We'll want to reuse their API and implementation unless there's a _very_ good reason not to.
 2. Given that ROOT 6 & 7 histograms are not compatible, we may need to support both.
 
 Many HEP experiments will need to do some sort of parallel histogramming in the medium term. So if we don't find an existing solution that we like, we may want to package our solution as a library outside of Marlin, or submit our improvements to ROOT.
