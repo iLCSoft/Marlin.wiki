@@ -19,7 +19,7 @@ Parallel histogramming is a trade-off between CPU usage, RAM usage, scalability 
 - Mutexes and atomic bins are most RAM-efficient, but cost CPU time and do not scale well to many concurrent accesses.
     * Mutex cost can be amortized by filling many points at once, unclear if users can & will do it.
     * Atomics allow concurrent access across bins, but do not support batching like mutexes.
-- Thread-local histograms are most scalable and cost minimal CPU, but RAM scales linearly with threads.
+- Thread-local histograms are most scalable and cost minimal CPU, but RAM usage is O(Nthreads).
 - A compromise with several locked histograms, but <1/thread, allows fine-tuning the memory/scalability compromise at some implementation complexity cost.
 
 A quick microbenchmark of these specific strategies can be found at https://github.com/HadrienG2/parallel-histograms-bench . Be aware that the performance numbers were measured on a meager 4-core + HT laptop and should probably be re-run on a bigger compute node with more CPU cores.
