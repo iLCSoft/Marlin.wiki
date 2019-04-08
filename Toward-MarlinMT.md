@@ -22,7 +22,7 @@ Parallel histogramming is a trade-off between CPU usage, RAM usage, scalability 
 - Thread-local histograms scale well and use little CPU, but RAM usage is O(Nthreads).
 - A compromise with several locked histograms, but <1/thread, allows fine-tuning the memory/scalability compromise at some implementation complexity cost.
 
-A quick microbenchmark of these specific strategies can be found at https://github.com/HadrienG2/parallel-histograms-bench . Be aware that the performance numbers were measured on a meager 4-core + HT laptop and should probably be re-run on a bigger compute node with more CPU cores.
+A quick microbenchmark of these specific strategies can be found at https://github.com/HadrienG2/parallel-histograms-bench .
 
 Linear RAM usage may be a concern because there are some extreme histogramming use cases around data quality monitoring, with tens of thousands of histograms. But we may not want to penalize the speed and scalability of all code just because such use cases can come up. So being able to use multiple implementation strategies would be welcome.
 
