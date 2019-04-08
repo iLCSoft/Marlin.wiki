@@ -34,7 +34,7 @@ Parallel histogramming is not a new problem, and surely we can find past experim
 - ROOT 7 histograms should be more parallel-friendly, current preview should be investigated
 - Parallel histogramming also came up in Geant4, may want to ask Guy Barrand @ LAL
 
-ROOT histograms have had many development hours put into them, and they are what users will expect, so...
+ROOT histograms have had many hours put into them, and are what users will expect, so...
 
 1. We'll want to reuse their API and implementation unless there's a _very_ good reason not to.
 2. Given that ROOT 6 & 7 histograms are not compatible, we may need to support both.
